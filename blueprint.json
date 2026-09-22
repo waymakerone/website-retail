@@ -4,19 +4,54 @@
   "description": "A product-focused website for shops, brands, and makers to showcase and sell their products.",
   "category": "website",
   "framework": null,
-  "tags": ["retail", "shop", "store", "ecommerce", "products", "boutique", "brand", "maker", "handmade", "fashion"],
+  "tags": [
+    "retail",
+    "shop",
+    "store",
+    "ecommerce",
+    "products",
+    "boutique",
+    "brand",
+    "maker",
+    "handmade",
+    "fashion"
+  ],
   "is_featured": false,
   "difficulty": "beginner",
   "estimated_time": "15 minutes with Host Direct",
   "commander_tools": [],
   "app_type": "cx",
   "sections": [
-    { "id": "hero", "name": "Hero Banner", "purpose": "Showcase brand and hero product with shop CTA" },
-    { "id": "featured", "name": "Featured Products", "purpose": "3-6 hero products with images, names, prices, and buy links" },
-    { "id": "categories", "name": "Product Categories", "purpose": "Large image tiles for browsing by category" },
-    { "id": "story", "name": "Brand Story", "purpose": "The story behind the brand — origins, uniqueness, values" },
-    { "id": "newsletter", "name": "Newsletter", "purpose": "Email capture with discount or early access incentive" },
-    { "id": "contact", "name": "Contact & Social", "purpose": "Store location, hours, social media links (especially Instagram)" }
+    {
+      "id": "hero",
+      "name": "Hero Banner",
+      "purpose": "Showcase brand and hero product with shop CTA"
+    },
+    {
+      "id": "featured",
+      "name": "Featured Products",
+      "purpose": "3-6 hero products with images, names, prices, and buy links"
+    },
+    {
+      "id": "categories",
+      "name": "Product Categories",
+      "purpose": "Large image tiles for browsing by category"
+    },
+    {
+      "id": "story",
+      "name": "Brand Story",
+      "purpose": "The story behind the brand — origins, uniqueness, values"
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter",
+      "purpose": "Email capture with discount or early access incentive"
+    },
+    {
+      "id": "contact",
+      "name": "Contact & Social",
+      "purpose": "Store location, hours, social media links (especially Instagram)"
+    }
   ],
   "design": {
     "colorPalette": "Neutral — white or off-white background, black text, brand accent for CTAs",
@@ -27,5 +62,12 @@
   "starter_prompt": "I want to build a retail website using the WaymakerOS Retail blueprint. Use host_blueprint_get with blueprint_id \"website-retail\" to get the full blueprint, then guide me through building it with Host Direct.",
   "seo_title": "Retail Website Template — Build with AI | WaymakerOS",
   "seo_description": "Build a product showcase website in minutes with AI. Featured products, brand story, newsletter — perfect for shops, boutiques, and makers.",
-  "seo_keywords": ["retail website template", "product showcase website AI", "shop website builder"]
+  "seo_keywords": [
+    "retail website template",
+    "product showcase website AI",
+    "shop website builder"
+  ],
+  "topics": [
+    "websites"
+  ]
 }
